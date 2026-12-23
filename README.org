@@ -4,6 +4,6 @@ Model Context Protocol server for Common Lisp.
 
 |---------+------------------------------------------------------|
 | source  | git:https://github.com/cl-ai-project/cl-mcp.git     |
-| commit  | be1f48d                                              |
+| commit  | 0c351da                                              |
 | systems | cl-mcp                                               |
 |---------+------------------------------------------------------|
